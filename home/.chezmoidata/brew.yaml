@@ -78,9 +78,7 @@ brew:
       - 'ghostty'
       - 'google-chrome'
       - 'mailmate'
-      - 'netnewswire'
       - 'nordvpn'
-      - 'notion'
       - 'obsidian'
       - 'signal'
       - 'slack'
@@ -94,7 +92,6 @@ brew:
     mas:
       "1Password for Safari": 1569813296
       "Color Picker": 1545870783
-      "Keynote": 409183694
       "Kindle": 302584613
       "NextDNS": 1464122853
       "Poolsuite FM": 1514817810
