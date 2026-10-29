@@ -60,6 +60,7 @@ this again once the refile is done."
      ("p" "Link with body" entry (file "notes.org")
       "* %?[[%:link][%:description]]\nCaptured On: %U\n#+BEGIN_QUOTE\n%i\n#+END_QUOTE"
       :prepend t :empty-lines 1)))
+  (org-return-follows-link t)
   (org-startup-indented t)
   (org-todo-keywords
    '((sequence "TODO(t)" "STARTED(s)" "WAITING(w)" "|" "DONE(d)" "CANCELED(c)")))
@@ -90,6 +91,7 @@ this again once the refile is done."
   :custom
   (denote-directory
    (expand-file-name "zettelkasten/" my-org-directory))
+  (denote-org-store-link-to-heading 'id)
   :config
   (denote-rename-buffer-mode 1))
 
