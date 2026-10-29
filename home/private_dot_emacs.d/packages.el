@@ -61,6 +61,8 @@
 
 (use-package elpher
   :ensure t
+  :custom
+  (elpher-default-url-type "gemini")
   :bind
   (:map elpher-mode-map
         ("RET" . elpher-follow-current-link)
@@ -76,6 +78,9 @@
     (dolist (var '("SSH_AUTH_SOCK"))
       (add-to-list 'exec-path-from-shell-variables var))
     (exec-path-from-shell-initialize)))
+
+(use-package gemini-mode
+  :ensure t)
 
 (use-package ghostel
   :ensure t
