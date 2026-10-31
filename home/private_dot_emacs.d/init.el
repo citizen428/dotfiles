@@ -127,6 +127,12 @@
      ("ff" "find-file $1")
      ("ll" "ls -l $@*"))))
 
+(use-package eww
+  :demand t
+  :hook
+  (eww-mode . (lambda () (text-scale-set 1)))
+  (eww-after-render . eww-readable))
+
 (use-package flyspell
   :custom
   (flyspell-delay-use-timer t)
