@@ -48,6 +48,9 @@
   (mouse-drag-and-drop-region t)
   (mouse-drag-and-drop-region-cross-program t)
   (mouse-yank-at-point t)
+  ;; Treesitter
+  (treesit-enabled-modes t)
+  (treesit-auto-install-grammar 'always)
   ;; Misc
   (calendar-week-start-day 1)
   (dired-auto-revert-buffer t)
