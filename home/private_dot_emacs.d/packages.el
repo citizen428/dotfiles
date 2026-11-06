@@ -1,12 +1,10 @@
 ;; -*- lexical-binding: t; -*-
 
-(use-package alabaster-themes :ensure t)
-
 (use-package auto-dark
   :ensure t
   :when (eq system-type 'gnu/linux)
   :custom
-  (auto-dark-themes '((modus-vivendi-tinted) (modus-operandi-tinted)))
+  (auto-dark-themes '((fjord-dark) (fjord-light)))
   :config
   (defun my/server-auto-dark (frame)
     (with-selected-frame frame

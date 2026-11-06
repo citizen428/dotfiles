@@ -165,6 +165,8 @@
   (tab-bar-select-tab-modifiers '(super))
   (tab-bar-tab-hints t))
 
+(add-to-list 'load-path "~/src/fjord-themes/")
+(require 'fjord-themes)
 (use-package theme
   :no-require t
   :when (bound-and-true-p ns-emacs-plus-version)
@@ -173,8 +175,8 @@
     "Load theme, taking current system APPEARANCE into consideration."
     (mapc #'disable-theme custom-enabled-themes)
     (pcase appearance
-      ('light (load-theme 'alabaster-themes-light-mono t))
-      ('dark (load-theme 'alabaster-themes-dark-mono t))))
+      ('light (load-theme 'fjord-light t))
+      ('dark (load-theme 'fjord-dark t))))
   (add-hook 'ns-system-appearance-change-functions #'my/apply-theme))
 
 (use-package whitespace
