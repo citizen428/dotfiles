@@ -103,9 +103,6 @@
                (preserve-size . (nil . t)))))
         (ghostel-project)))))
 
-(use-package geiser-guile
-  :ensure t)
-
 (use-package helpful
   :ensure t
   :bind
@@ -180,3 +177,24 @@
 
 (use-package zig-mode
   :ensure t)
+
+;; Lisps
+
+;;; Clojure
+(use-package cider
+  :ensure t)
+
+(use-package clojure-mode
+  :ensure t)
+
+;;; Scheme
+(use-package geiser-guile
+  :ensure t)
+
+;;; Common Lisp
+(use-package sly
+  :ensure t
+  :init
+  (let ((helper (expand-file-name "~/.roswell/helper.el")))
+    (when (file-exists-p helper)
+      (load helper))))
