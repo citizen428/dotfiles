@@ -153,14 +153,26 @@
   :ensure t
   :hook (ibuffer-mode . nerd-icons-ibuffer-mode))
 
-(use-package project-x
+(use-package perspective
   :ensure t
-  :after project
+  :bind
+  ("C-x C-b" . persp-list-buffers)
   :custom
-  (project-x-auto-save-delay 5)
-  (project-prompter #'project-x--project-prompt)
-  (project-x-mode t)
-  (project-x-tabs-mode t))
+  (persp-mode-prefix-key (kbd "C-c p"))
+  (persp-sort 'oldest)
+  (persp-state-default-file (locate-user-emacs-file "persp-state"))
+  :init
+  (persp-mode)
+  :config
+  (dolist (n (number-sequence 1 9))
+    (keymap-global-set (format "s-%d" n)
+                       (lambda () (interactive) (persp-switch-by-number n))))
+  (define-advice project-switch-project (:before (dir) persp)
+    (persp-switch (project-name (project-current nil dir))))
+  (add-hook 'kill-emacs-hook #'persp-state-save)
+  (with-eval-after-load 'consult
+    (consult-customize consult-source-buffer :hidden t :default nil)
+    (add-to-list 'consult-buffer-sources persp-consult-source)))
 
 (use-package super-save
   :ensure t
