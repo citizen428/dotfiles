@@ -35,7 +35,6 @@ brew:
       - 'procs'
       - 'ripgrep'
       - 'rlwrap'
-      - 'rtk'
       - 'rustup'
       - 'starship'
       - 'syncthing'
