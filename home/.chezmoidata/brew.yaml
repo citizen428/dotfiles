@@ -84,7 +84,6 @@ brew:
       - 'spotify'
       - 'steam'
       - 'telegram'
-      - 'visual-studio-code'
       - 'vlc'
       - 'whatsapp'
       - 'zoom'
