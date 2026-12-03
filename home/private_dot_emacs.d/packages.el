@@ -129,6 +129,9 @@
   :bind (:map inf-ruby-minor-mode-map
               ("C-c C-s" . inf-ruby-console-auto)))
 
+(use-package just-mode
+  :ensure t)
+
 (use-package magit
   :ensure t)
 
