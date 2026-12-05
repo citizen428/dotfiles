@@ -197,7 +197,11 @@
   :ensure t)
 
 (use-package clojure-mode
-  :ensure t)
+  :ensure t
+  :custom
+  (clojure-indent-style 'always-indent)
+  (clojure-indent-keyword-style 'always-indent)
+  (clojure-enable-indent-specs nil))
 
 ;;; Scheme
 (use-package geiser-guile
