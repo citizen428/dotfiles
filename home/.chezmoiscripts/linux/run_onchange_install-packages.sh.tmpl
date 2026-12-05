@@ -9,6 +9,6 @@ brew {{ . | quote }}
 {{ end -}}
 EOF
 {{ range .brew.linux.flatpaks -}}
-flatpak install -y flathub {{ . | quote }}
+flatpak install --system -y flathub {{ . | quote }}
 {{ end -}}
 {{ end -}}
