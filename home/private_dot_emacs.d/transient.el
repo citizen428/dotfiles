@@ -82,7 +82,7 @@
       ("op" "Project file" my/org-open-project-file)]
      ["Other"
       ("e" "Emoji" emoji-insert)
-      ("f" "Elfeed" elfeed-search)
+      ("f" "Elfeed" elfeed)
       ("g" "Magit" magit-status)
       ("m" "Mu4e" mu4e)]
      [""
