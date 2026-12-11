@@ -1,3 +1,4 @@
+# -*- mode: conf-unix;-*-
 [user]
   name = Michael Kohl
   email = me@citizen428.net
@@ -110,3 +111,5 @@
   recent = !"GIT_EXTERNAL_DIFF=difft git log -p --ext-diff"
 [gpg]
   format = ssh
+[url "git@github.com:"]
+    insteadOf = https://github.com/
