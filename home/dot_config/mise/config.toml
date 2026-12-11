@@ -10,9 +10,14 @@ compile = false
 
 [tools]
 crystal = "latest"
+gleam = "latest"
 go = "latest"
 node = "latest"
 odin = "latest"
 python = "latest"
-ruby = "latest"
+ruby = {
+  version = "latest",
+  postinstall = "gem install activesupport amazing_print methodfinder"
+}
 zig = "latest"
+zls = "latest"
