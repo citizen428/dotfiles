@@ -1,7 +1,7 @@
 [user]
   name = Michael Kohl
   email = me@citizen428.net
-  signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMyJI+7JXGQORxEo1dso9sy1epesfERLGzCBWN1p2I7j
+  signingkey = ~/.ssh/git
 [core]
   attributesfile = ~/.gitattributes
   autocrlf = input
